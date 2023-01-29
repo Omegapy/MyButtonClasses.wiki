@@ -1,12 +1,12 @@
   ~~~c++
 
-   /*---------------------------------------------------
+    /*---------------------------------------------------
 
         Default construtor (empty)
         - raylib default font
 
      ----------------------------------------------------*/
-    ButtonR();
+    ButtonO();
 
     /*---------------------------------------------------
 
@@ -15,7 +15,7 @@
         text, position
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y);
+    ButtonO(string text, float x, float y);
 
     /*------------------------------------------------------------
 
@@ -26,17 +26,17 @@
         Note: the font size will modify the size of the button
 
      -------------------------------------------------------------*/
-    ButtonR(string text, float x, float y, float fontSize);
+    ButtonO(string text, float x, float y, float fontSize);
 
     /*---------------------------------------------------
 
         Constructor-3
         - raylib default font
-        text, position, font size, font color, 
+        text, position, font size, font color,
         button color
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, float fontSize, Color fontColor, Color btnColor);
+    ButtonO(string text, float x, float y, float fontSize, Color fontColor, Color btnColor);
 
     /*---------------------------------------------------
 
@@ -46,16 +46,16 @@
         button color, border color
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, float fontSize, Color fontColor, Color btnColor, Color borderColor);
+    ButtonO(string text, float x, float y, float fontSize, Color fontColor, Color btnColor, Color borderColor);
 
     /*---------------------------------------------------
 
         Constructor-5
         - loaded font
-        text, position, font 
+        text, position, font
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, Font &font);
+    ButtonO(string text, float x, float y, Font &font);
 
     /*---------------------------------------------------
 
@@ -64,7 +64,7 @@
         text, position, font, font size
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, Font &font, float fontSize);
+    ButtonO(string text, float x, float y, Font &font, float fontSize);
 
     /*---------------------------------------------------
 
@@ -74,7 +74,7 @@
         button color
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor);
+    ButtonO(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor);
 
     /*---------------------------------------------------
 
@@ -84,6 +84,6 @@
         button color, border color
 
      ----------------------------------------------------*/
-    ButtonR(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor, Color borderColor);
+    ButtonO(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor, Color borderColor);
 
 ~~~
