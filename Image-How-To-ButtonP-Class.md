@@ -14,7 +14,7 @@ This image will output the following result:
  <img src="https://user-images.githubusercontent.com/121726699/215525326-1301db31-02dd-41be-b733-3ae5dd43ed0f.PNG">
 </p>
 
-***
+****
 
 The .png image above should be cropped like so:
 
@@ -27,4 +27,5 @@ To obtain the following result:
 <p align="center">
  <img src="https://user-images.githubusercontent.com/121726699/215528208-807577c3-ad45-4800-8603-639dbedbca51.PNG">
 </p>
+
 ***
