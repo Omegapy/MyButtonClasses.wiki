@@ -19,5 +19,12 @@ This image will output the following result:
 The .png image above should be cropped like so:
 
 <p align="center">
- <img img width="172" height="90" src="https://user-images.githubusercontent.com/121726699/215527503-141e0f33-0404-410a-8dba-cc727cead51d.PNG">
+ <img width="172" height="90" src="https://user-images.githubusercontent.com/121726699/215527503-141e0f33-0404-410a-8dba-cc727cead51d.PNG">
 </p>
+
+To obtain the following result:
+
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/121726699/215528208-807577c3-ad45-4800-8603-639dbedbca51.PNG">
+</p>
+***
