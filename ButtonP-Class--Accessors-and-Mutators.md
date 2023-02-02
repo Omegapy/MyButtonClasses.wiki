@@ -88,6 +88,14 @@
      -----------------------------------------------------*/
     void setPressedColor(Color btnPressedColor);
 
+    /*----------------------------------------------------
+
+         Sets text position
+         does NOT resizes the button to fit the text
+
+     -----------------------------------------------------*/
+    void setTextPosition(float x, float y);
+
 
 private:
 
