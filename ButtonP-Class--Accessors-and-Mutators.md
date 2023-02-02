@@ -90,11 +90,10 @@
 
     /*----------------------------------------------------
 
-         Sets text position
-         does NOT resizes the button to fit the text
+        Sets the button position on the screen
 
      -----------------------------------------------------*/
-    void setTextPosition(float x, float y);
+    void setBtnPosition(float btnX, float btnY);
 
 
 private:
