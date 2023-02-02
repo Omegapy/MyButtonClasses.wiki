@@ -1,12 +1,12 @@
 ~~~c++
 
 //----------------------------------------------------------------------------
-        Mutators Inherited from BottonR
+        Mutators Inherited from ButtonR
 //----------------------------------------------------------------------------
 
      /*----------------------------------------------------------
 
-        Builds the botton,
+        Builds the button,
         computes size from the font size and length of the text
 
      -----------------------------------------------------------*/
@@ -23,7 +23,7 @@
     /*----------------------------------------------------
 
         Sets font size and
-        Resizes button to fit text
+        Resizes the button to fit the text
         Takes a string
 
      -----------------------------------------------------*/
@@ -32,7 +32,7 @@
     /*----------------------------------------------------
 
         Sets font size and
-        does NOT resizes button to fit text
+        does NOT resizes the button to fit the text
         Takes a string
 
      -----------------------------------------------------*/
@@ -41,7 +41,7 @@
     /*----------------------------------------------------
 
          Sets text and
-         Resizes button to fit text
+         Resizes the button to fit the text
          Takes a string
 
      -----------------------------------------------------*/
@@ -50,7 +50,7 @@
     /*----------------------------------------------------
 
          Sets text and
-         does NOT resizes button to fit text
+         does NOT resizes the button to fit the text
          Takes a string
 
      -----------------------------------------------------*/
@@ -59,7 +59,7 @@
     /*----------------------------------------------------
 
          Sets text position
-         does NOT resizes button to fit text
+         does NOT resizes the button to fit the text
 
      -----------------------------------------------------*/
     void setTextPosition(float x, float y);
