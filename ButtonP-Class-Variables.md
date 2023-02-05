@@ -9,7 +9,7 @@ Note: The variables for this class are public.
           fontSpacing = 2.0f;
     Color fontColor = RAYWHITE;
     bool isRayFont = true;
-    bool is_font = false;
+    bool isFont = false;
     
     //---- Text
     string text = "Button";
@@ -22,7 +22,7 @@ Note: The variables for this class are public.
         See mutators to modify the button’s position,
         the text’s position in the button, and the button’s size.
     */
-    bool resizeBtn = true;
+    bool txtResizeBtn = true;
     float btnWidth = (textSize.x + 3.5f * oneCharSize.x),
           btnHeight = textSize.y * (float)(2.0f * (textSize.y / fontSize));
     Vector2 btnPos = { 750, 100 };
