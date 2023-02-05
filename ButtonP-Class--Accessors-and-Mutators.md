@@ -83,7 +83,7 @@
 
     /*----------------------------------------------------
 
-        Sets the pressed color for button and text
+        Sets the pressed color for the button and text
 
      -----------------------------------------------------*/
     void setPressedColor(Color btnPressedColor);
@@ -94,7 +94,13 @@
 
      -----------------------------------------------------*/
     void setBtnPosition(float btnX, float btnY);
+    /*----------------------------------------------------
 
+        Sets sizes of the button,
+        does not resize fonts
+
+     -----------------------------------------------------*/
+    void setBtnSize(float btnWidth, float btnHeight);
 
 private:
 
