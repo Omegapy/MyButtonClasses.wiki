@@ -89,4 +89,13 @@
 
      -----------------------------------------------------*/
     void setBtnPosition(float btnX, float btnY);
+
+    /*----------------------------------------------------
+
+        Sets sizes of the button,
+        does not resize fonts
+
+     -----------------------------------------------------*/
+    void setBtnSize(float btnWidth, float btnHeight);
+
 ~~~
