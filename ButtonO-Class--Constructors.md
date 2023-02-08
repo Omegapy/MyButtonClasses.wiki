@@ -81,9 +81,20 @@
         Constructor-8
         - loaded font
         text, position, font, font size, font color,
-        button color, border color
+        button color, border-color
 
      ----------------------------------------------------*/
     ButtonO(string text, float x, float y, Font &font, float fontSize, Color fontColor, Color btnColor, Color borderColor);
+
+
+    /*---------------------------------------------------
+
+        constructor-9
+        - loaded font
+        text, font, font size
+
+     ----------------------------------------------------*/
+    ButtonO(string text, Font &font, float fontSize);
+
 
 ~~~
