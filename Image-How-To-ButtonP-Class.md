@@ -6,7 +6,7 @@ You want to use .png images:heavy_exclamation_mark:
 
 For example, the following .png image has a size of 323 by 323:
 <p align="center">
- <img width="172" height="172"src="https://user-images.githubusercontent.com/121726699/215524644-1e262215-6118-4334-8d33-b03ccc586294.PNG">
+ <img src="https://user-images.githubusercontent.com/121726699/215524644-1e262215-6118-4334-8d33-b03ccc586294.PNG">
 </p>
 
 This image will output the following result:
@@ -19,7 +19,7 @@ This image will output the following result:
 The .png image above should be cropped like so:
 
 <p align="center">
- <img width="172" height="90" src="https://user-images.githubusercontent.com/121726699/215527503-141e0f33-0404-410a-8dba-cc727cead51d.PNG">
+ <img src="https://user-images.githubusercontent.com/121726699/215527503-141e0f33-0404-410a-8dba-cc727cead51d.PNG">
 </p>
 
 To obtain the following result:
